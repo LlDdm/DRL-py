@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="WebServers">
+    <option name="servers">
+      <webServer id="eb0aa35e-ed18-4e7a-9a0d-069a66b9b4b8" name="my_server">
+        <fileTransfer rootFolder="/home/cloudos/LL" accessType="SFTP" host="connect.westb.seetacloud.com" port="18773" sshConfigId="f32c2f3f-f51f-4c26-90ce-fe2a3c0f0b07" sshConfig="root@connect.westb.seetacloud.com:18773 password">
+          <advancedOptions>
+            <advancedOptions dataProtectionLevel="Private" passiveMode="true" shareSSLContext="true" />
+          </advancedOptions>
+        </fileTransfer>
+      </webServer>
+    </option>
+  </component>
+</project>

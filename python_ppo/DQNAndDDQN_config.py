@@ -1,0 +1,11 @@
+
+class DQNAndDDQNConfig:
+# DQN & DDQN Params
+    DQN_LR = 1e-3
+    DQN_GAMMA = 0.99
+    DQN_EPSILON_START = 1.0
+    DQN_EPSILON_END = 0.05
+    DQN_EPSILON_DECAY = 2000  # Decay steps
+    DQN_BUFFER_SIZE = 10000
+    DQN_BATCH_SIZE = 64
+    DQN_TARGET_UPDATE_FREQ = 100 # Steps

@@ -1,0 +1,6 @@
+class GAConfig:
+    # GA Params
+    GA_POPULATION_SIZE = 2
+    GA_ELITISM = 2
+    GA_MUTATION_RATE = 0.1
+    GA_MUTATION_SCALE = 0.02
